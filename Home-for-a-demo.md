@@ -1,1 +1,1 @@
-Welcome to the data wiki of Slemme
+Welcome to the data wiki of slemme
